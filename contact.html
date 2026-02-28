@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momo King - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🥟 Momo King</div>
+
+    <!-- Menu Links -->
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <!-- Social Icons on Top-Right -->
+    <div class="social-icons-header">
+        <a href="https://wa.me/919876543210" target="_blank" title="WhatsApp">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp">
+        </a>
+        <a href="https://www.facebook.com/YourPage" target="_blank" title="Facebook">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+        </a>
+        <a href="https://www.instagram.com/YourPage" target="_blank" title="Instagram">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram">
+        </a>
+    </div>
+
+    <div class="dark-mode-toggle" onclick="toggleDarkMode()">🌓</div>
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section reveal">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+
+        <!-- INFO BOXES -->
+        <div class="contact-info">
+            <div class="info-box">
+                <h3>📍 Address</h3>
+                <p>Main Market, Your City</p>
+            </div>
+            <div class="info-box">
+                <h3>📞 Phone</h3>
+                <p>+91 9876543210</p>
+            </div>
+            <div class="info-box">
+                <h3>📧 Email</h3>
+                <p>info@momoking.com</p>
+            </div>
+            <div class="info-box social-icons">
+                <h3>Follow Us</h3>
+                <a href="https://www.facebook.com/YourPage" target="_blank">Facebook</a> |
+                <a href="https://www.instagram.com/YourPage" target="_blank">Instagram</a> |
+                <a href="https://wa.me/919876543210" target="_blank">WhatsApp</a>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <form class="contact-form">
+            <h2>Send a Message</h2>
+            <div class="form-group">
+                <input type="text" required>
+                <label>Full Name</label>
+            </div>
+            <div class="form-group">
+                <input type="email" required>
+                <label>Email Address</label>
+            </div>
+            <div class="form-group">
+                <textarea rows="4" required></textarea>
+                <label>Your Message</label>
+            </div>
+            <button type="submit" class="form-btn">Send Message</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 Momo King | All Rights Reserved
+</footer>
+
+<a href="https://wa.me/919876543210?text=Hi%20Momo%20King!%20I%20want%20to%20place%20an%20order." 
+   class="whatsapp-float" target="_blank">💬</a>
+
+<script src="script.js"></script>
+</body>
+</html>
